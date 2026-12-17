@@ -1,0 +1,17 @@
+<Solution>
+  <Project Path="src/Appearance/Appearance.csproj" />
+  <Project Path="src/Core/Core.csproj" />
+  <Project Path="src/CryptoToolkit/CryptoToolkit.csproj" />
+  <Project Path="src/CryptoToolkit.Core/CryptoToolkit.Core.csproj" />
+  <Project Path="src/Developer/Developer.csproj" />
+  <Project Path="src/Files/Files.csproj" />
+  <Project Path="src/Monitor/Monitor.csproj" />
+  <Project Path="src/Network/Network.csproj" />
+  <Project Path="src/Shell/Shell.csproj" />
+  <Project Path="src/System/System.csproj" />
+  <Project Path="src/Telemetry/Telemetry.csproj" />
+  <Project Path="src/UI/UI.csproj" />
+  <Project Path="tests/CryptoToolkit.Tests/CryptoToolkit.Tests.csproj" />
+  <Project Path="tests/Forge.Tests/Forge.Tests.csproj" />
+  <Project Path="tests/Visual/Visual.csproj" />
+</Solution>

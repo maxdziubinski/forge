@@ -1,0 +1,51 @@
+[
+  {
+    "Id": "hash-generator",
+    "Name": "Hash generator",
+    "Icon": "hash",
+    "Description": "Calculate and compare digests for text or files.",
+    "Keywords": "md5 sha blake hmac checksum salt crc"
+  },
+  {
+    "Id": "encoding",
+    "Name": "Encoding & decoding",
+    "Icon": "code",
+    "Description": "Transform text between representations.",
+    "Keywords": "base64 base32 base58 binary hex ascii url unicode html rot13"
+  },
+  {
+    "Id": "encryption",
+    "Name": "Encryption",
+    "Icon": "lock",
+    "Description": "Encrypt or decrypt text and files with authentication.",
+    "Keywords": "ctk aes gcm chacha20"
+  },
+  {
+    "Id": "pgp",
+    "Name": "OpenPGP",
+    "Icon": "key",
+    "Description": "Manage session keys, encrypt, sign and verify.",
+    "Keywords": "pgp rsa signature"
+  },
+  {
+    "Id": "passwords",
+    "Name": "Password tools",
+    "Icon": "fingerprint",
+    "Description": "Generate passwords and passphrases or verify password records.",
+    "Keywords": "argon2id pbkdf2 bcrypt"
+  },
+  {
+    "Id": "utilities",
+    "Name": "Byte utilities",
+    "Icon": "tool",
+    "Description": "Generate random bytes, compare files or inspect a byte range.",
+    "Keywords": "hex viewer xor checksum uuid"
+  },
+  {
+    "Id": "inspect",
+    "Name": "Token & certificate",
+    "Icon": "eye",
+    "Description": "Decode JWTs or inspect an X.509 certificate offline.",
+    "Keywords": "jwt pem der x509"
+  }
+]

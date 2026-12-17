@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0-windows7.0": {
+      "Forge.Appearance": {
+        "type": "Project",
+        "dependencies": {
+          "Forge.Core": "[1.1.5, )"
+        }
+      },
+      "Forge.Core": {
+        "type": "Project"
+      },
+      "Forge.Telemetry": {
+        "type": "Project"
+      }
+    },
+    "net10.0-windows7.0/win-x64": {}
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "Id": "system-info",
+    "Name": "System inventory",
+    "Icon": "tool",
+    "Description": "Inspect Windows and hardware using local, read-only providers.",
+    "Keywords": "cpu ram gpu bios motherboard battery disks uptime storage health"
+  },
+  {
+    "Id": "task-viewer",
+    "Name": "Processes & services",
+    "Icon": "pulse",
+    "Description": "View a snapshot without changing system configuration.",
+    "Keywords": "startup services running software environment"
+  },
+  {
+    "Id": "live-metrics",
+    "Name": "Live utilisation",
+    "Icon": "pulse",
+    "Description": "Follow CPU, memory and available GPU readings. Switching tabs stops polling.",
+    "Keywords": "performance monitor"
+  }
+]

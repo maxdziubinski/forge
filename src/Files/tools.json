@@ -1,0 +1,44 @@
+[
+  {
+    "Id": "folder-analysis",
+    "Name": "Folder analysis",
+    "Icon": "file",
+    "Description": "Find large or duplicate files and compare folders. Source files remain untouched.",
+    "Keywords": "size duplicates manifest checksum directory"
+  },
+  {
+    "Id": "file-inspector",
+    "Name": "File inspector",
+    "Icon": "eye",
+    "Description": "Read a file signature, inspect bytes or calculate a SHA-256 digest.",
+    "Keywords": "hex viewer magic header"
+  },
+  {
+    "Id": "split-join",
+    "Name": "Split & join",
+    "Icon": "swap",
+    "Description": "Create a new parts folder or rebuild a file after verifying its checksums.",
+    "Keywords": "split combine chunks"
+  },
+  {
+    "Id": "image-tools",
+    "Name": "Image tools",
+    "Icon": "eye",
+    "Description": "Inspect or re-encode a single image without copying source metadata.",
+    "Keywords": "metadata png jpeg resize compress"
+  },
+  {
+    "Id": "pdf",
+    "Name": "PDF pages",
+    "Icon": "file",
+    "Description": "Combine documents or extract pages into new files.",
+    "Keywords": "merge split extract"
+  },
+  {
+    "Id": "rename",
+    "Name": "Batch renaming",
+    "Icon": "swap",
+    "Description": "Preview a file name prefix or undo a previous batch.",
+    "Keywords": "rename undo"
+  }
+]

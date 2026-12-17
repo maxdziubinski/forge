@@ -1,0 +1,65 @@
+[
+  {
+    "Id": "structured-data",
+    "Name": "Structured data",
+    "Icon": "code",
+    "Description": "Validate, format and convert local documents.",
+    "Keywords": "json yaml xml csv sql formatter minifier"
+  },
+  {
+    "Id": "regex",
+    "Name": "Regular expressions",
+    "Icon": "hash",
+    "Description": "Test a .NET pattern with a bounded execution time.",
+    "Keywords": "regex matches groups"
+  },
+  {
+    "Id": "text-tools",
+    "Name": "Text workshop",
+    "Icon": "tool",
+    "Description": "Inspect Unicode text or transform lines.",
+    "Keywords": "word count frequency case deduplicate sort filter diff compare"
+  },
+  {
+    "Id": "convert",
+    "Name": "Conversions",
+    "Icon": "swap",
+    "Description": "Convert bases, units, byte order, timestamps and colours.",
+    "Keywords": "binary decimal hex storage unix date rgb"
+  },
+  {
+    "Id": "generate",
+    "Name": "Test data",
+    "Icon": "dice",
+    "Description": "Create synthetic records and placeholder text.",
+    "Keywords": "uuid guid lorem ipsum"
+  },
+  {
+    "Id": "qr",
+    "Name": "QR codes",
+    "Icon": "code",
+    "Description": "Generate a PNG or read a QR code from an image. Decoded links never open automatically.",
+    "Keywords": "barcode"
+  },
+  {
+    "Id": "markdown",
+    "Name": "Markdown preview",
+    "Icon": "eye",
+    "Description": "Preview Markdown offline. Remote images and HTML are disabled.",
+    "Keywords": "md"
+  },
+  {
+    "Id": "cron",
+    "Name": "Cron schedules",
+    "Icon": "pulse",
+    "Description": "Find the next ten occurrences of a five-field cron expression in UTC.",
+    "Keywords": "schedule"
+  },
+  {
+    "Id": "colour",
+    "Name": "Colour picker",
+    "Icon": "eye",
+    "Description": "Adjust RGB channels and copy hexadecimal or CSS values.",
+    "Keywords": "rgb hex"
+  }
+]

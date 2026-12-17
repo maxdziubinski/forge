@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0-windows7.0": {
+      "BouncyCastle.Cryptography": {
+        "type": "Transitive",
+        "resolved": "2.7.0",
+        "contentHash": "U+12df8UEWHgBi04YVf/Lgi2dy3SItlIYvHjjEVa/BngCQIzDCDRBk50DDByCfDvSbe5pRNFr3b7UrVK2kMcLw=="
+      },
+      "Cronos": {
+        "type": "Transitive",
+        "resolved": "0.13.0",
+        "contentHash": "Nkve+Yi0+ol3ntSBRHeW0ka9cJQ8vndSUvvkXqF9LVqwpoqWueyxu/HS275r98RDOmF7/mzRnZW5XXUBXob+TA=="
+      },
+      "Markdig": {
+        "type": "Transitive",
+        "resolved": "1.6.0",
+        "contentHash": "rJEpDfPM8wrfXUgkNejjg2bJN9bciy44uVyRwKUI+92CnSmbaLeJTLPYcCdvgM4RFsKrhs8d2H2hO78yZpMl3g=="
+      },
+      "Microsoft.SqlServer.TransactSql.ScriptDom": {
+        "type": "Transitive",
+        "resolved": "180.154.0",
+        "contentHash": "epYZJ+0ZSx/u1KZwF8e8wfqPO3KS67EijVJi+EgveLuQaU3a4GRNP5R6kOUrGBv8K+kDpAtCcGBjn5c9NwWW6A=="
+      },
+      "PdfPig": {
+        "type": "Transitive",
+        "resolved": "0.1.16",
+        "contentHash": "qQcbsNMYVY+K5ELptax2S8thNMk0+rSQq3H/KdYj3LLcko8yTCz8y5KIvsKxIyAuTN0ZYNnfsZkM+0EvxTwHVA=="
+      },
+      "System.IO.Hashing": {
+        "type": "Transitive",
+        "resolved": "10.0.0",
+        "contentHash": "MqSp5IfX9RdWVwTED0WSRL1kZDNB7GlFj64O/NAJs4uO1beBHWEAFLlC7j8Fw/PkI+SUzooLVNvAe4aEkSwsRg=="
+      },
+      "YamlDotNet": {
+        "type": "Transitive",
+        "resolved": "18.1.1",
+        "contentHash": "K/mJp2XLo+4WXQqCIQmY1wBg5rUOq/sNcVUqF5jukMswYKVVzOPMVMDTBfTCOvyLIk9CXSVemJBaIMu2aDHQIg=="
+      },
+      "ZXing.Net": {
+        "type": "Transitive",
+        "resolved": "0.16.11",
+        "contentHash": "OZfAVu88hl87BffQ+rlWCj/vLvAhhCK4QnFaoveeF/MY8SjHNSYBQ3qyUEWlPKNgBQGh1syXhCDg10vUnCsqkg=="
+      },
+      "cryptotoolkit.core": {
+        "type": "Project",
+        "dependencies": {
+          "BouncyCastle.Cryptography": "[2.7.0, )",
+          "System.IO.Hashing": "[10.0.0, )"
+        }
+      },
+      "Forge.Appearance": {
+        "type": "Project",
+        "dependencies": {
+          "Forge.Core": "[1.1.5, )"
+        }
+      },
+      "Forge.Core": {
+        "type": "Project"
+      },
+      "Forge.Crypto": {
+        "type": "Project",
+        "dependencies": {
+          "CryptoToolkit.Core": "[1.1.5, )",
+          "Forge.UI": "[1.1.5, )"
+        }
+      },
+      "Forge.Developer": {
+        "type": "Project",
+        "dependencies": {
+          "Cronos": "[0.13.0, )",
+          "Forge.UI": "[1.1.5, )",
+          "Markdig": "[1.6.0, )",
+          "Microsoft.SqlServer.TransactSql.ScriptDom": "[180.154.0, )",
+          "YamlDotNet": "[18.1.1, )",
+          "ZXing.Net": "[0.16.11, )"
+        }
+      },
+      "Forge.Files": {
+        "type": "Project",
+        "dependencies": {
+          "Forge.UI": "[1.1.5, )",
+          "PdfPig": "[0.1.16, )"
+        }
+      },
+      "Forge.Monitor": {
+        "type": "Project",
+        "dependencies": {
+          "Forge.Appearance": "[1.1.5, )",
+          "Forge.Telemetry": "[1.1.5, )"
+        }
+      },
+      "Forge.Network": {
+        "type": "Project",
+        "dependencies": {
+          "Forge.UI": "[1.1.5, )"
+        }
+      },
+      "Forge.Shell": {
+        "type": "Project",
+        "dependencies": {
+          "Forge.UI": "[1.1.5, )"
+        }
+      },
+      "Forge.System": {
+        "type": "Project",
+        "dependencies": {
+          "Forge.Telemetry": "[1.1.5, )",
+          "Forge.UI": "[1.1.5, )"
+        }
+      },
+      "Forge.Telemetry": {
+        "type": "Project"
+      },
+      "Forge.UI": {
+        "type": "Project",
+        "dependencies": {
+          "Forge.Appearance": "[1.1.5, )"
+        }
+      }
+    },
+    "net10.0-windows7.0/win-x64": {}
+  }
+}

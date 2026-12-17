@@ -1,0 +1,30 @@
+[
+  {
+    "Id": "subnet-calculator",
+    "Name": "Subnet calculator",
+    "Icon": "network",
+    "Description": "Inspect an IPv4 or IPv6 prefix and subdivide it offline.",
+    "Keywords": "cidr mask broadcast host range vlsm binary"
+  },
+  {
+    "Id": "diagnostics",
+    "Name": "Network diagnostics",
+    "Icon": "pulse",
+    "Description": "Run one diagnostic against a host you administer. DNS, ping and trace send network traffic only when you press Run.",
+    "Keywords": "dns ping traceroute adapter"
+  },
+  {
+    "Id": "port-reference",
+    "Name": "Port reference",
+    "Icon": "code",
+    "Description": "Look up service names and port numbers in the local Windows services file.",
+    "Keywords": "tcp udp protocol"
+  },
+  {
+    "Id": "mac-lookup",
+    "Name": "MAC manufacturer",
+    "Icon": "network",
+    "Description": "Search a local IEEE MA-L registry CSV without contacting a server.",
+    "Keywords": "oui address vendor"
+  }
+]

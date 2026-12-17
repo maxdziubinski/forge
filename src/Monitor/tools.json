@@ -1,0 +1,9 @@
+[
+  {
+    "Id": "monitor",
+    "Name": "Hardware monitor",
+    "Icon": "pulse",
+    "Description": "Open the live sensor dashboard in its own window.",
+    "Keywords": "temperature gpu cpu ram disk widget tray"
+  }
+]
